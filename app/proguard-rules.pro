@@ -1,0 +1,4 @@
+-dontwarn okhttp3.**
+-keep class com.abyss.manager.data.model.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
